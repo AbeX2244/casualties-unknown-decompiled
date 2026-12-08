@@ -14,4 +14,4 @@ Decompiled code is not the original source code.
 Unofficial repository.
 All rights belong to their respective owners. No license is granted
 to reuse or redistribute this content.
-If Orsoniks or Oro Interactive asks me to take this down i will.
+If Orsoniks or Oro Interactive asks me to take this down, I will.

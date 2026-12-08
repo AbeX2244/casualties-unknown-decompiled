@@ -1,0 +1,143 @@
+{
+	"m_AudioMixer": { "m_Collection": "resources.assets", "m_PathID": 2694 },
+	"m_CorrespondingSourceObject": { "m_Collection": "resources.assets", "m_PathID": 0 },
+	"m_FloatValues": [
+		{
+			"Key": {
+				"m_Data_0_": 3941773443,
+				"m_Data_1_": 1322377782,
+				"m_Data_2_": 1042784899,
+				"m_Data_3_": 2807660185
+			},
+			"Value": 0
+		},
+		{
+			"Key": {
+				"m_Data_0_": 3059204115,
+				"m_Data_1_": 1074698479,
+				"m_Data_2_": 854836877,
+				"m_Data_3_": 2381368635
+			},
+			"Value": 1
+		},
+		{
+			"Key": {
+				"m_Data_0_": 4085940639,
+				"m_Data_1_": 1146658659,
+				"m_Data_2_": 2247112377,
+				"m_Data_3_": 2156464845
+			},
+			"Value": 22000
+		},
+		{
+			"Key": {
+				"m_Data_0_": 1696608680,
+				"m_Data_1_": 1126715976,
+				"m_Data_2_": 296358786,
+				"m_Data_3_": 3357666847
+			},
+			"Value": 1
+		},
+		{
+			"Key": {
+				"m_Data_0_": 1428621272,
+				"m_Data_1_": 1201875398,
+				"m_Data_2_": 2075397801,
+				"m_Data_3_": 1351400520
+			},
+			"Value": 1
+		},
+		{
+			"Key": {
+				"m_Data_0_": 3612908829,
+				"m_Data_1_": 1139085662,
+				"m_Data_2_": 3032475561,
+				"m_Data_3_": 106561324
+			},
+			"Value": 0
+		},
+		{
+			"Key": {
+				"m_Data_0_": 2662104186,
+				"m_Data_1_": 1222418672,
+				"m_Data_2_": 4196239489,
+				"m_Data_3_": 1382826970
+			},
+			"Value": 0.01
+		},
+		{
+			"Key": {
+				"m_Data_0_": 3812342388,
+				"m_Data_1_": 1316275033,
+				"m_Data_2_": 2847713200,
+				"m_Data_3_": 1612105483
+			},
+			"Value": 0.4
+		},
+		{
+			"Key": {
+				"m_Data_0_": 1687956941,
+				"m_Data_1_": 1305649176,
+				"m_Data_2_": 1919103134,
+				"m_Data_3_": 2607050577
+			},
+			"Value": 345
+		},
+		{
+			"Key": {
+				"m_Data_0_": 274600026,
+				"m_Data_1_": 1176223978,
+				"m_Data_2_": 2317986463,
+				"m_Data_3_": 791013550
+			},
+			"Value": 0.605
+		},
+		{
+			"Key": {
+				"m_Data_0_": 1682646437,
+				"m_Data_1_": 1137010130,
+				"m_Data_2_": 1157404853,
+				"m_Data_3_": 3511283304
+			},
+			"Value": 0
+		},
+		{
+			"Key": {
+				"m_Data_0_": 3986457648,
+				"m_Data_1_": 1112672018,
+				"m_Data_2_": 2089564060,
+				"m_Data_3_": 63085320
+			},
+			"Value": 1
+		},
+		{
+			"Key": {
+				"m_Data_0_": 1653753674,
+				"m_Data_1_": 1210799300,
+				"m_Data_2_": 3953239688,
+				"m_Data_3_": 3721762508
+			},
+			"Value": 0
+		},
+		{
+			"Key": {
+				"m_Data_0_": 664860726,
+				"m_Data_1_": 1085091118,
+				"m_Data_2_": 4135480970,
+				"m_Data_3_": 2424119857
+			},
+			"Value": 0.5
+		}
+	],
+	"m_HideFlags": 0,
+	"m_Name": "Snapshot",
+	"m_PrefabAsset": { "m_Collection": "resources.assets", "m_PathID": 0 },
+	"m_PrefabInstance": { "m_Collection": "resources.assets", "m_PathID": 0 },
+	"m_SnapshotID": {
+		"m_Data_0_": 1983526540,
+		"m_Data_1_": 1341213320,
+		"m_Data_2_": 1869363094,
+		"m_Data_3_": 3863462913
+	},
+	"m_TransitionOverrides": []
+}

@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 250344640, guid: 57c9a3e5193e26c4b968cc86e528416d, type: 3}
+  m_Name: WastelandProfile
+  m_EditorClassIdentifier:
+  components:
+  - {fileID: 11400000, guid: b12200ed3786f5648aae0b121bdb236f, type: 2}
+  - {fileID: 11400000, guid: f27d06f591d327840a60a3fb9d5320e3, type: 2}
+  - {fileID: 11400000, guid: f56c647f02cff2b4b9d02a91e92ced97, type: 2}
+  - {fileID: 11400000, guid: 7c4cf7850c9f1f04fa25eeb9b9f9a794, type: 2}
+  - {fileID: 11400000, guid: 483ecd46ba9846c4a971eebddf160eb1, type: 2}

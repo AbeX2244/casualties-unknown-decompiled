@@ -1,0 +1,264 @@
+{
+	"m_AudioMixerGroupViews": [
+		{
+			"m_Guids": [
+				{
+					"m_Data_0_": 2711594386,
+					"m_Data_1_": 1226343166,
+					"m_Data_2_": 3581339571,
+					"m_Data_3_": 753979755
+				}
+			],
+			"m_Name": "View"
+		}
+	],
+	"m_CorrespondingSourceObject": { "m_Collection": "resources.assets", "m_PathID": 0 },
+	"m_CurrentViewIndex": 0,
+	"m_EnableSuspend": true,
+	"m_ExposedParameters": [
+		{
+			"m_Guid": {
+				"m_Data_0_": 3941773443,
+				"m_Data_1_": 1322377782,
+				"m_Data_2_": 1042784899,
+				"m_Data_3_": 2807660185
+			},
+			"m_Name": "TRhJhHJ"
+		},
+		{
+			"m_Guid": {
+				"m_Data_0_": 664860726,
+				"m_Data_1_": 1085091118,
+				"m_Data_2_": 4135480970,
+				"m_Data_3_": 2424119857
+			},
+			"m_Name": "VNiuSwL"
+		},
+		{
+			"m_Guid": {
+				"m_Data_0_": 1653753674,
+				"m_Data_1_": 1210799300,
+				"m_Data_2_": 3953239688,
+				"m_Data_3_": 3721762508
+			},
+			"m_Name": "HkvWskN"
+		},
+		{
+			"m_Guid": {
+				"m_Data_0_": 2662104186,
+				"m_Data_1_": 1222418672,
+				"m_Data_2_": 4196239489,
+				"m_Data_3_": 1382826970
+			},
+			"m_Name": "OrqKpqH"
+		},
+		{
+			"m_Guid": {
+				"m_Data_0_": 3612908829,
+				"m_Data_1_": 1139085662,
+				"m_Data_2_": 3032475561,
+				"m_Data_3_": 106561324
+			},
+			"m_Name": "ppvRJPH"
+		},
+		{
+			"m_Guid": {
+				"m_Data_0_": 1428621272,
+				"m_Data_1_": 1201875398,
+				"m_Data_2_": 2075397801,
+				"m_Data_3_": 1351400520
+			},
+			"m_Name": "OopTPIN"
+		},
+		{
+			"m_Guid": {
+				"m_Data_0_": 4085940639,
+				"m_Data_1_": 1146658659,
+				"m_Data_2_": 2247112377,
+				"m_Data_3_": 2156464845
+			},
+			"m_Name": "wrIShqH"
+		}
+	],
+	"m_HideFlags": 0,
+	"m_MasterGroup": { "m_Collection": "resources.assets", "m_PathID": 2696 },
+	"m_MixerConstant": {
+		"m_EffectGUIDs": [
+			{
+				"m_Data_0_": 1017668433,
+				"m_Data_1_": 1305025179,
+				"m_Data_2_": 1168997267,
+				"m_Data_3_": 3562157735
+			},
+			{
+				"m_Data_0_": 2829819975,
+				"m_Data_1_": 1192788129,
+				"m_Data_2_": 106872249,
+				"m_Data_3_": 1079419362
+			},
+			{
+				"m_Data_0_": 2874118081,
+				"m_Data_1_": 1259646859,
+				"m_Data_2_": 3419794326,
+				"m_Data_3_": 1018093788
+			},
+			{
+				"m_Data_0_": 1567271134,
+				"m_Data_1_": 1177678109,
+				"m_Data_2_": 1535474833,
+				"m_Data_3_": 814427807
+			},
+			{
+				"m_Data_0_": 2977444984,
+				"m_Data_1_": 1236790099,
+				"m_Data_2_": 1500827020,
+				"m_Data_3_": 4031748933
+			}
+		],
+		"m_Effects": [
+			{
+				"m_Bypass": false,
+				"m_GroupConstantIndex": 0,
+				"m_ParameterIndices": [],
+				"m_PrevEffectIndex": 4294967295,
+				"m_SendTargetEffectIndex": 4294967295,
+				"m_Type": -2,
+				"m_WetMixLevelIndex": 4294967295
+			},
+			{
+				"m_Bypass": false,
+				"m_GroupConstantIndex": 0,
+				"m_ParameterIndices": [
+					2,
+					3
+				],
+				"m_PrevEffectIndex": 0,
+				"m_SendTargetEffectIndex": 4294967295,
+				"m_Type": 3,
+				"m_WetMixLevelIndex": 4294967295
+			},
+			{
+				"m_Bypass": false,
+				"m_GroupConstantIndex": 0,
+				"m_ParameterIndices": [
+					4,
+					5,
+					6,
+					7
+				],
+				"m_PrevEffectIndex": 1,
+				"m_SendTargetEffectIndex": 4294967295,
+				"m_Type": 7,
+				"m_WetMixLevelIndex": 4294967295
+			},
+			{
+				"m_Bypass": false,
+				"m_GroupConstantIndex": 0,
+				"m_ParameterIndices": [
+					8,
+					9,
+					10,
+					11,
+					12
+				],
+				"m_PrevEffectIndex": 2,
+				"m_SendTargetEffectIndex": 4294967295,
+				"m_Type": 6,
+				"m_WetMixLevelIndex": 4294967295
+			},
+			{
+				"m_Bypass": false,
+				"m_GroupConstantIndex": 0,
+				"m_ParameterIndices": [
+					13
+				],
+				"m_PrevEffectIndex": 3,
+				"m_SendTargetEffectIndex": 4294967295,
+				"m_Type": 8,
+				"m_WetMixLevelIndex": 4294967295
+			}
+		],
+		"m_ExposedParameterIndices": [
+			0,
+			13,
+			12,
+			6,
+			5,
+			4,
+			2
+		],
+		"m_ExposedParameterNames": [
+			3191261416,
+			1360420638,
+			3911790975,
+			4222650658,
+			3523300402,
+			3075713328,
+			1995775208
+		],
+		"m_GroupGUIDs": [
+			{
+				"m_Data_0_": 2711594386,
+				"m_Data_1_": 1226343166,
+				"m_Data_2_": 3581339571,
+				"m_Data_3_": 753979755
+			}
+		],
+		"m_GroupNameBuffer": "TWFzdGVyAAA=",
+		"m_Groups": [
+			{
+				"m_BypassEffects": false,
+				"m_Mute": false,
+				"m_ParentConstantIndex": -1,
+				"m_PitchIndex": 1,
+				"m_Solo": false,
+				"m_VolumeIndex": 0
+			}
+		],
+		"m_NumSideChainBuffers": 0,
+		"m_PluginEffectNameBuffer": "AA==",
+		"m_SnapshotGUIDs": [
+			{
+				"m_Data_0_": 1983526540,
+				"m_Data_1_": 1341213320,
+				"m_Data_2_": 1869363094,
+				"m_Data_3_": 3863462913
+			}
+		],
+		"m_SnapshotNameBuffer": "U25hcHNob3QAAA==",
+		"m_Snapshots": [
+			{
+				"m_NameHash": 3577444195,
+				"m_TransitionIndices": [],
+				"m_TransitionTypes": [],
+				"m_Values": [
+					0,
+					1,
+					22000,
+					1,
+					1,
+					0,
+					0.01,
+					0.4,
+					345,
+					0.605,
+					0,
+					1,
+					0,
+					0.5
+				]
+			}
+		]
+	},
+	"m_Name": "MusicMix",
+	"m_OutputGroup": { "m_Collection": "resources.assets", "m_PathID": 0 },
+	"m_PrefabAsset": { "m_Collection": "resources.assets", "m_PathID": 0 },
+	"m_PrefabInstance": { "m_Collection": "resources.assets", "m_PathID": 0 },
+	"m_Snapshots": [
+		{ "m_Collection": "resources.assets", "m_PathID": 2698 }
+	],
+	"m_StartSnapshot": { "m_Collection": "resources.assets", "m_PathID": 2698 },
+	"m_SuspendThreshold": -80,
+	"m_TargetSnapshot": { "m_Collection": "resources.assets", "m_PathID": 2698 },
+	"m_UpdateMode": 0
+}

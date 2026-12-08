@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 250344640, guid: 57c9a3e5193e26c4b968cc86e528416d, type: 3}
+  m_Name: SandProfile
+  m_EditorClassIdentifier:
+  components:
+  - {fileID: 11400000, guid: 25b51b97b0104014584ddb69a24ecad6, type: 2}
+  - {fileID: 11400000, guid: f9fc8ee47facb144aa58ebbb225216cc, type: 2}
+  - {fileID: 11400000, guid: 538a616f8155f6f418505d5c76d7d17e, type: 2}
+  - {fileID: 11400000, guid: 58542fc269d34594090dd38acc6706ea, type: 2}
+  - {fileID: 11400000, guid: 3ba090f36b1352b459a8f39a760608f4, type: 2}

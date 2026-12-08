@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 47f04a8f53b034445abda186c6a53bba
+timeCreated: 1796733472
+licenseType: Free
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures:
+  - _ShapeLightTexture0: {fileID: 0}
+  userData:
+  assetBundleName:
+  assetBundleVariant:

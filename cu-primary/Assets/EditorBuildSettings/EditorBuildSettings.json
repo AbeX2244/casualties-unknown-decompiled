@@ -1,0 +1,26 @@
+{
+	"m_ConfigObjects": {},
+	"m_HideFlags": 0,
+	"m_Scenes": [
+		{
+			"m_Enabled": true,
+			"m_Guid": {
+				"m_Data_0_": 670750687,
+				"m_Data_1_": 1084676573,
+				"m_Data_2_": 1208937136,
+				"m_Data_3_": 1146300382
+			},
+			"m_Path": "Assets/Scenes/PreGen.unity"
+		},
+		{
+			"m_Enabled": true,
+			"m_Guid": {
+				"m_Data_0_": 4194273004,
+				"m_Data_1_": 1272772321,
+				"m_Data_2_": 1770417849,
+				"m_Data_3_": 3219772731
+			},
+			"m_Path": "Assets/Scenes/SampleScene.unity"
+		}
+	]
+}

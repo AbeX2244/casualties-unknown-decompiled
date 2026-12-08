@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 250344640, guid: 57c9a3e5193e26c4b968cc86e528416d, type: 3}
+  m_Name: GravelProfile
+  m_EditorClassIdentifier:
+  components:
+  - {fileID: 11400000, guid: 9e2c99582ba8bcd4bbbd7c4de2a192a2, type: 2}
+  - {fileID: 11400000, guid: 4d573e7c4505b0345a47873182723834, type: 2}
+  - {fileID: 11400000, guid: eff011bc56802014eaa98b71c0d7d076, type: 2}
+  - {fileID: 11400000, guid: 7f9ddeebb891d734cbbc8294541047ac, type: 2}
+  - {fileID: 11400000, guid: 16117699d49e06049b84d4ff50148e99, type: 2}
+  - {fileID: 11400000, guid: 7a66ddb9d1367734bb4830865308927f, type: 2}

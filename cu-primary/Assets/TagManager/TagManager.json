@@ -1,0 +1,69 @@
+{
+	"m_Layers": [
+		"Default",
+		"TransparentFX",
+		"Ignore Raycast",
+		"",
+		"Water",
+		"UI",
+		"Ground",
+		"Item",
+		"Limb",
+		"Body",
+		"Descriptor",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		"",
+		""
+	],
+	"m_SortingLayers": [
+		{
+			"m_Locked": false,
+			"m_Name": "Back",
+			"m_UniqueID": 3308341727
+		},
+		{
+			"m_Locked": false,
+			"m_Name": "Default",
+			"m_UniqueID": 0
+		},
+		{
+			"m_Locked": false,
+			"m_Name": "Top",
+			"m_UniqueID": 4225429121
+		},
+		{
+			"m_Locked": false,
+			"m_Name": "LineOfSight",
+			"m_UniqueID": 40165281
+		}
+	],
+	"m_Tags": [
+		"BlockGround",
+		"ContextMenu",
+		"ShopBought",
+		"RadialCenter",
+		"TradeThing",
+		"RipThing",
+		"CraftThing",
+		"RecipesThing",
+		"ContainerBack"
+	]
+}

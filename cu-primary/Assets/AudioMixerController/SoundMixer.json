@@ -1,0 +1,152 @@
+{
+	"m_AudioMixerGroupViews": [
+		{
+			"m_Guids": [
+				{
+					"m_Data_0_": 144341068,
+					"m_Data_1_": 1263074435,
+					"m_Data_2_": 274657176,
+					"m_Data_3_": 3889500804
+				}
+			],
+			"m_Name": "View"
+		}
+	],
+	"m_CorrespondingSourceObject": { "m_Collection": "resources.assets", "m_PathID": 0 },
+	"m_CurrentViewIndex": 0,
+	"m_EnableSuspend": true,
+	"m_ExposedParameters": [
+		{
+			"m_Guid": {
+				"m_Data_0_": 1764762830,
+				"m_Data_1_": 1240855475,
+				"m_Data_2_": 3739787177,
+				"m_Data_3_": 1414073160
+			},
+			"m_Name": "KkqhlkH"
+		},
+		{
+			"m_Guid": {
+				"m_Data_0_": 2935063210,
+				"m_Data_1_": 1137055941,
+				"m_Data_2_": 504570498,
+				"m_Data_3_": 3444567957
+			},
+			"m_Name": "TRhJhHJ"
+		},
+		{
+			"m_Guid": {
+				"m_Data_0_": 3045373410,
+				"m_Data_1_": 1084648570,
+				"m_Data_2_": 2023800741,
+				"m_Data_3_": 534584042
+			},
+			"m_Name": "VOOroIH"
+		}
+	],
+	"m_HideFlags": 0,
+	"m_MasterGroup": { "m_Collection": "resources.assets", "m_PathID": 2697 },
+	"m_MixerConstant": {
+		"m_EffectGUIDs": [
+			{
+				"m_Data_0_": 1559710691,
+				"m_Data_1_": 1306621280,
+				"m_Data_2_": 379573951,
+				"m_Data_3_": 3797896686
+			},
+			{
+				"m_Data_0_": 1718712739,
+				"m_Data_1_": 1084966013,
+				"m_Data_2_": 2255164554,
+				"m_Data_3_": 1559749675
+			}
+		],
+		"m_Effects": [
+			{
+				"m_Bypass": false,
+				"m_GroupConstantIndex": 0,
+				"m_ParameterIndices": [],
+				"m_PrevEffectIndex": 4294967295,
+				"m_SendTargetEffectIndex": 4294967295,
+				"m_Type": -2,
+				"m_WetMixLevelIndex": 4294967295
+			},
+			{
+				"m_Bypass": false,
+				"m_GroupConstantIndex": 0,
+				"m_ParameterIndices": [
+					2,
+					3
+				],
+				"m_PrevEffectIndex": 0,
+				"m_SendTargetEffectIndex": 4294967295,
+				"m_Type": 3,
+				"m_WetMixLevelIndex": 4294967295
+			}
+		],
+		"m_ExposedParameterIndices": [
+			1,
+			0,
+			2
+		],
+		"m_ExposedParameterNames": [
+			1018191485,
+			3191261416,
+			583380278
+		],
+		"m_GroupGUIDs": [
+			{
+				"m_Data_0_": 144341068,
+				"m_Data_1_": 1263074435,
+				"m_Data_2_": 274657176,
+				"m_Data_3_": 3889500804
+			}
+		],
+		"m_GroupNameBuffer": "TWFzdGVyAAA=",
+		"m_Groups": [
+			{
+				"m_BypassEffects": false,
+				"m_Mute": false,
+				"m_ParentConstantIndex": -1,
+				"m_PitchIndex": 1,
+				"m_Solo": false,
+				"m_VolumeIndex": 0
+			}
+		],
+		"m_NumSideChainBuffers": 0,
+		"m_PluginEffectNameBuffer": "AA==",
+		"m_SnapshotGUIDs": [
+			{
+				"m_Data_0_": 985643854,
+				"m_Data_1_": 1265610850,
+				"m_Data_2_": 1551399832,
+				"m_Data_3_": 1936432382
+			}
+		],
+		"m_SnapshotNameBuffer": "U25hcHNob3QAAA==",
+		"m_Snapshots": [
+			{
+				"m_NameHash": 3577444195,
+				"m_TransitionIndices": [],
+				"m_TransitionTypes": [],
+				"m_Values": [
+					0,
+					1,
+					22000,
+					1
+				]
+			}
+		]
+	},
+	"m_Name": "SoundMixer",
+	"m_OutputGroup": { "m_Collection": "resources.assets", "m_PathID": 0 },
+	"m_PrefabAsset": { "m_Collection": "resources.assets", "m_PathID": 0 },
+	"m_PrefabInstance": { "m_Collection": "resources.assets", "m_PathID": 0 },
+	"m_Snapshots": [
+		{ "m_Collection": "resources.assets", "m_PathID": 2699 }
+	],
+	"m_StartSnapshot": { "m_Collection": "resources.assets", "m_PathID": 2699 },
+	"m_SuspendThreshold": -80,
+	"m_TargetSnapshot": { "m_Collection": "resources.assets", "m_PathID": 2699 },
+	"m_UpdateMode": 0
+}

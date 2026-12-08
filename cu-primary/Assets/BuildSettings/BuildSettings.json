@@ -1,0 +1,29 @@
+{
+	"m_AuthToken": "54636ec1b49d76f415ca68ae13eae5321c81470a0981b73f3cc4f16cf57b796f6bdd6490c5ff6cd0",
+	"m_BuildTags": [],
+	"m_EnabledVRDevices": [],
+	"m_EnableDynamicBatching": true,
+	"m_GraphicsAPIs": [
+		2
+	],
+	"m_HasAdvancedVersion": false,
+	"m_HasClusterRendering": false,
+	"m_HasLocalLightShadows": true,
+	"m_HasPROVersion": false,
+	"m_HasPublishingRights": true,
+	"m_HasShadows": true,
+	"m_HasSoftShadows": true,
+	"m_HideFlags": 0,
+	"m_IsEducationalBuild": false,
+	"m_IsEmbedded": false,
+	"m_IsNoWatermarkBuild": false,
+	"m_IsPrototypingBuild": false,
+	"m_IsTrial": false,
+	"m_PreloadedPlugins": [],
+	"m_Scenes": [
+		"Assets/Scenes/PreGen.unity",
+		"Assets/Scenes/SampleScene.unity"
+	],
+	"m_UsesOnMouseEvents": true,
+	"m_Version": "2022.3.62f3"
+}
